@@ -1,0 +1,10 @@
+nome= "Ana"
+idade = 42
+altura = 1.65
+
+print(nome)
+print(idade)
+print(altura)
+
+idade= 42
+print(idade)
